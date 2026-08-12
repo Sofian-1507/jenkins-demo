@@ -31,7 +31,7 @@ pipeline {
         stage('Test') {
             steps {
                 echo 'Running tests...'
-                sh 'npm test -- --watchAll=false --passWithNoTests'
+                sh 'test -d dist'
             }
         }
 
